@@ -16,3 +16,7 @@ npm-debug.log*
 
 # Backups locais do instalador
 *.bak-*
+
+# Backups locais de migracao
+backups/
+
