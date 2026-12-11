@@ -1,0 +1,6 @@
+# Cole este bloco no final de ~/.codex/config.toml
+# Troque __CAMINHO_DO_COFRE__ pelo caminho absoluto, com barras normais.
+
+[mcp_servers.obsidian_hub]
+command = "npx"
+args = ["-y", "obsidian-mcp@2", "serve", "--vault", "notes=__CAMINHO_DO_COFRE__"]

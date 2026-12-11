@@ -1,0 +1,8 @@
+{
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "Notas",
+  "attachmentFolderPath": "Anexos",
+  "promptDelete": false,
+  "showLineNumber": true
+}

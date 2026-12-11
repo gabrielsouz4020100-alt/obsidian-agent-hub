@@ -1,0 +1,18 @@
+# Estado local do Obsidian
+vault/.obsidian/workspace.json
+vault/.obsidian/workspace-mobile.json
+vault/.obsidian/cache
+vault/.obsidian/plugins/*/data.json
+
+# Lixo do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node e logs
+node_modules/
+npm-debug.log*
+*.log
+
+# Backups locais do instalador
+*.bak-*

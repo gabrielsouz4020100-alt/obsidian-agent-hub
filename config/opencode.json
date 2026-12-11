@@ -1,0 +1,18 @@
+{
+  "mcp": {
+    "servers": {
+      "obsidian_hub": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "obsidian-mcp@2",
+          "serve",
+          "--vault",
+          "notes=__CAMINHO_DO_COFRE__"
+        ],
+        "enabled": true
+      }
+    }
+  }
+}

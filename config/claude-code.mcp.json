@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "obsidian_hub": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "obsidian-mcp@2",
+        "serve",
+        "--vault",
+        "notes=__CAMINHO_DO_COFRE__"
+      ]
+    }
+  }
+}
