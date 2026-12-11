@@ -44,9 +44,11 @@ Requisitos: Node.js 22 ou mais novo. O Obsidian é opcional para os agentes, mas
 1. Clone este repositório:
 
 ~~~bash
-git clone https://github.com/SEU_USUARIO/obsidian-agent-hub.git
+git clone https://github.com/gabrielsouz4020100-alt/obsidian-agent-hub.git
 cd obsidian-agent-hub
 ~~~
+
+O repositório nasce **privado**, porque o cofre pode receber notas pessoais. Para publicar como modelo, troque a visibilidade nas configurações do GitHub.
 
 2. Instale o servidor MCP e conecte os agentes que você tem:
 
